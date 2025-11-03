@@ -1,0 +1,36 @@
+# Memory and training files
+memory.json
+training_data.json
+tasks.json
+
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary audio files (if keeping for debugging)
+*.wav
+*.mp3
+*.m4a
+
